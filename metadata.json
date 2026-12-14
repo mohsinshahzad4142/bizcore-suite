@@ -1,0 +1,6 @@
+{
+  "name": "BizCore Suite",
+  "description": "Zero-backend, offline-first business operating system shell with IndexedDB persistence, white-label branding, modular plugin architecture, and master JSON backup/restore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
